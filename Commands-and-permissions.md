@@ -30,4 +30,18 @@ Permission: `ban.commands.history`
 Description: Gets the punishment history for the given `<player>` 
 
 ## Notification permissions
+Permission node | Description
+----------------|------------
+`ban.notify.ban` | Players with this permission node will get notified when a player is banned
+`ban.notify.kick` | Players with this permission node will get notified when a player is kicked
+`ban.notify.mute` | Players with this permission node will get notified when a player is muted
+`ban.notify.warn` | Players with this permission node will get notified when a player is warned
+`ban.notify.lockdown` | Players with the `ban.bypass.lockdown` permission will get notified on a lockdown
 
+## Bypass permissions
+Permission node | Description
+----------------|------------
+`ban.bypass.ban` | Players with this permission won't be affected by a ban
+`ban.bypass.kick` | Players with this permission won't be affected by a kick
+`ban.bypass.mute` | Players with this permission won't be affected by a mute
+`ban.bypass.lockdown` | Players with this permission won't be affected by a lockdown

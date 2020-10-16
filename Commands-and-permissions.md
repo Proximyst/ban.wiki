@@ -1,4 +1,3 @@
-# Commands and permissions
 This page provides a overview of the commands ban offers, as well as various other permissions.
 
 

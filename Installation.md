@@ -8,6 +8,6 @@ To use ban you need the following requirements:
 2. Drop the ban jar into velocitys `plugins` folder
 3. Start the proxy (you will receive an error message, this is normal since you have not configured a database yet.)
 4. Configure the MariaDB details in `plugins/ban/config.conf`. See the configuration page for more information about that
-5. Restart your proxy
+5. Restart your proxy  
 Done!  
 If you have any questions about the installation process, feel free to join our [Discord](https://discord.gg/aykZu32)
